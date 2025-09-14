@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CatClicker.io</title>
+    <link rel="stylesheet" href="./CSS/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<br><br><br>
+<div class="container">
+    <h1 class="counter" id="counter"><span id="clickCount">0</span> Pats:</h1>
+    <button class="cat" id="clickButton"><img src="./Images/cat.png" alt="Cat"></button>
+    <br>
+    <h4>The Most Simple Clicker Game made using plain JavaScript, Html, and CSS.</h4>
+    <p>Made by: Toastyzz</p>
+    <div class="upgrades">
+        <h2>Upgrades:</h2>
+        <button id="upgrade1" data-cost="10" data-multiplier="2">Buy a Human (Cost: 10)</button>
+        <button id="upgrade2" data-cost="50" data-multiplier="5">Buy a Massage Gun (Cost: 50)</button>
+        <br><br>
+        <button id="upgrade3" data-cost="70" data-multiplier="8">Buy Kid (Cost: 70)</button>
+        <button id="upgrade4" data-cost="120" data-multiplier="13">Buy Pet Shop (Cost: 120)</button>
+        <br><br>
+        <h2>What's New?</h2>
+        <ul>
+            <li><p>Added a New Upgrade: Kid</p></li>
+            <li><p>Added a New Upgrade: Pet Shop</p></li>
+            <li><p>Added a New Text: "The Most Simple Clicker Game made using plain JavaScript, Html, and CSS."</p></li>
+            <li><p>Added a New Text: "Made by: Toastyzz"</p></li>
+            <li><p>Fixed a Bug: Saving doesn't work.</p></li>
+        </ul>
+    </div>
+</div>
+</body>
+<script src="./JS/save.js"></script>
+<script src="./JS/clicking.js"></script>
+</html>

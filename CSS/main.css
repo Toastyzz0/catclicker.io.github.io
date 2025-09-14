@@ -1,0 +1,52 @@
+body {
+    background-color: #c8a47e;
+    font-family: 'Raleway', -apple-system, sans-serif;
+    color: #fff;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.cat img {
+    width: 340px;
+}
+
+.li {
+    
+}
+
+
+.cat img:hover {
+    width: 357px;
+}
+
+.counter {
+    font-size: 55px;
+}
+
+.cat {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0);
+    border: none;
+    border-radius: 10px;
+}
+
+.cat:hover {
+    cursor: pointer;
+}
+
+.upgrades button {
+    background-color: #7e5c28;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
